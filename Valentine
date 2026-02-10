@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine's Week 💘</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff4d6d, #ff85a1);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+    .card {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 40px 25px;
+      max-width: 500px;
+      width: 100%;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+    button {
+      padding: 12px 28px;
+      border-radius: 30px;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+    .yes { background: #fff; color: #ff4d6d; }
+    .no { background: #000; color: #fff; }
+    button:hover { transform: scale(1.05); }
+    .emoji { font-size: 4rem; margin-bottom: 15px; }
+    footer { margin-top: 25px; font-size: 0.85rem; opacity: 0.8; }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1 -->
+  <div class="card" id="page1">
+    <div class="emoji">💌</div>
+    <h1>Valentine's Week</h1>
+    <p>
+      Before I go any further… I need to ask you something important.
+    </p>
+    <p><strong>Are you interested in me? 💖</strong></p>
+    <button class="yes" onclick="goYes()">Yes</button>
+    <button class="no" onclick="goNo()">No</button>
+  </div>
+
+  <!-- PAGE 2 : NO -->
+  <div class="card" id="pageNo" style="display:none;">
+    <div class="emoji">😼🔪</div>
+    <h1>No? Really?</h1>
+    <p>
+      That hurts… but I won’t give up so easily 😏
+    </p>
+    <p>Maybe you clicked it by mistake?</p>
+    <button class="yes" onclick="tryAgain()">Try Again 🔁</button>
+  </div>
+
+  <!-- PAGE 3 : YES -->
+  <div class="card" id="pageYes" style="display:none;">
+    <div class="emoji">❤️‍🔥</div>
+    <h1>Then Read This…</h1>
+    <p>
+      From the first day, something about you felt different.
+      The way you exist, the way you smile, the way you make moments feel lighter.
+    </p>
+    <p>
+      I don’t love loudly for the world — I love deeply, honestly, and endlessly.
+      And every version of my future somehow has <strong>you</strong> in it.
+    </p>
+    <p>
+      This Valentine’s week isn’t about roses or chocolates for me.
+      It’s about choosing you… again and again.
+    </p>
+    <p><strong>Happy Valentine’s Week ❤️</strong></p>
+    <footer>— Yours, Shubham</footer>
+  </div>
+
+  <script>
+    function goYes() {
+      document.getElementById('page1').style.display = 'none';
+      document.getElementById('pageYes').style.display = 'block';
+    }
+    function goNo() {
+      document.getElementById('page1').style.display = 'none';
+      document.getElementById('pageNo').style.display = 'block';
+    }
+    function tryAgain() {
+      document.getElementById('pageNo').style.display = 'none';
+      document.getElementById('page1').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
+
